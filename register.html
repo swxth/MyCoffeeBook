@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="shortcut icon" href="logo.png.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="contentstyle.css">
+    <style>
+        body{
+            background-color:rgb(159, 123, 95);
+            color: rgb(59, 9, 9);
+            text-align:left;
+        }
+        a:link {
+  color:rgb(59, 9, 9);
+  background-color: transparent;
+  text-decoration: none;
+}
+a:hover {
+  color:rgb(59, 9, 9);
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Registration Form</h1>
+    <p>Please fill in the below form to join our community.</p>
+    <form action="registered.html" method="get">
+        <!--taking username-->
+        <label for="name">Name :</label><br>
+        <input type="text" name="UserName" required><br><br>
+        <!--taking email-->
+        <label for="email">Email ID :</label><br>
+        <input type="email" name="UserEmailID" required><br><br>
+        <!--taking mobile number-->
+        <label for="mobile">Mobile :</label><br>
+        <input type="tel" name="UserMobile"><br>
+        <!--asking for gender-->
+        <p>Select your gender</p>
+        <input type="radio" name="gender" value="This person is male">Male 
+        <input type="radio" name="gender" value="This person is female">Female<br><br>
+        Date of Birth :
+        <input type="date" name="" id=""><br><br>
+        <!--asking country-->
+        <label for="country">Country :</label><br>
+        <input type="text" name="Country" value="INDIA" disabled><br><br>
+        <!--asking country-->
+        <label for="state">State :</label><br>
+        <input type="text" name="State" value="TamilNadu" disabled><br><br>
+        <!--asking country-->
+        <label for="city">City :</label><br>
+        <input type="text" name="City" value="Chennai"><br><br>
+        <label for="selfintro">Describe about yourself :</label><br><br>
+        <textarea name="selfintro" cols="70" rows="10" required></textarea><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Clear"><br><br><br>
+        <hr id="hr">
+    <h3>Find us :</h3>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <a id="contact" href="https://www.facebook.com/cafechn/" class="fa fa-facebook"></a>   <a id="contact" href="https://twitter.com/cafechn" class="fa fa-twitter"></a> <a id="contact" href="https://in.linkedin.com/in/cafe-chennai-41414b143" class="fa fa-linkedin"></a> <a id="contact" href="https://www.instagram.com/cafes.of.chennai/" class="fa fa-instagram"></a> 

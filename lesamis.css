@@ -1,0 +1,74 @@
+
+  
+  div.scroll-container img {
+    padding: 10px;
+  }
+  
+  .nav{
+    color:rgb(59, 9, 9) ;
+    text-align: center;
+  }
+
+  .formbutton{
+    float: left!important;
+    background-color:rgb(159, 123, 95);
+    color: rgb(59, 9, 9);
+    margin-left: 0.5cm;
+  }
+  
+  
+  .scroll-images {
+    width: 100%;
+    height:fit-content;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior:smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  .scroll-images::-webkit-scrollbar {
+    width: 5px;
+    height: 3px;
+    background-color: #aaa;
+    -webkit-appearance: none;
+  }
+  
+  .scroll-images::-webkit-scrollbar-thumb {
+    background-color:rgb(59, 9, 9);
+  }
+  
+  .gallery {
+    overflow: hidden;
+  }  
+
+  .scroll-container {
+    padding: 0px 30px;
+    position: relative;
+  }
+  .left {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  .right {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  #hr{
+    border-color:rgb(59, 9, 9) ;
+  }
+
+  #contact{
+    color:rgb(59, 9, 9) ;
+  }
+  
+  .align{
+    text-align: left;
+    margin-left: 0.5cm;
+  }
