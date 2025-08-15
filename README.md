@@ -104,7 +104,8 @@ Simply open index.html in your browser, or use a local development server:
 **Preview**
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a08fb6ea-cb08-4308-9d1c-662f5832f1ae" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8f3d7469-7ea7-49ef-bbda-6ff99a02c8a8" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/e876bb79-6fdd-49fa-9deb-ed942bd1f685" />
+
 
 
 **Author**
